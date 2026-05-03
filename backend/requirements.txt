@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+langchain
+langchain-openai
+langchain-google-genai
+langchain-groq
+tavily-python
+beautifulsoup4
+requests
+rich
+pydantic
